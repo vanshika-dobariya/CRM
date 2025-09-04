@@ -1,0 +1,1 @@
+export const REQUIRE_FIELD = 'This field is require';

@@ -1,0 +1,47 @@
+.bannerRow{
+    padding: 3rem;
+}
+.fCol{
+    align-items: end;
+}
+.sCol{
+    align-items: end;
+    text-align: end;
+}
+.textDiv{
+    // margin-top: 5rem;
+    // margin-left: 4rem;
+}
+.bannerText {
+    margin-top: 20px;
+    justify-content: left;
+    font-weight: 400;
+    font-size: 45px;
+    line-height: 77px;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+}
+
+.bannerImg{
+    padding: auto;
+}
+.border {
+    z-index: -1;
+    width: 830px;
+    height: 400px;
+    /* min-width: 200px;
+    min-height: 200px; */
+    /* max-width: 1049px;
+    max-height: 536; */
+    position: absolute;
+    /* top: 29%; */
+    bottom: 0%;
+    /* background-size: cover; */
+    left: 0%;
+    /* right: auto; */
+    /* margin-bottom: -20rem;
+    font-size: 59px;
+    line-height: 77px;
+    letter-spacing: 0.5px;
+    padding-bottom: 20px; */
+}
